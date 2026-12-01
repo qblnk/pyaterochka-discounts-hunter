@@ -1,0 +1,19 @@
+# Основные зависимости консольного охотника.
+# curl_cffi: HTTP-транспорт с браузерным TLS/HTTP2-отпечатком.
+curl_cffi>=0.7,<1
+
+# SQLite для истории находок и дедупликации.
+aiosqlite>=0.20
+
+# Чтение .env.
+python-dotenv>=1.0
+
+# Терминал и системные уведомления Windows.
+rich>=13.7
+win11toast>=0.36
+
+# Необязательный fallback через Chromium.
+# Устанавливается отдельно, потому что скачивает сборку браузера:
+#   pip install playwright
+#   python -m playwright install chromium
+# playwright>=1.45
